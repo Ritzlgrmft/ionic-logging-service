@@ -4,7 +4,7 @@ import { resolve } from "path";
 export default defineConfig({
     resolve: {
         alias: {
-            "ionic-logging-service": resolve(__dirname, "../../dist/ionic-logging-service"),
+            "ionic-logging-service": resolve(import.meta.dirname, "../../dist/ionic-logging-service"),
         },
     },
 });
