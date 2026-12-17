@@ -10,17 +10,21 @@
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
             "tsConfig": "projects/ionic-logging-service/tsconfig.lib.json",
-            "project": "projects/ionic-logging-service/ng-package.json"
+            "outputPath": "dist/ionic-logging-service",
+            "allowedNonPeerDependencies": [
+              "log4javascript"
+            ]
           },
           "configurations": {
             "production": {
-              "project": "projects/ionic-logging-service/ng-package.prod.json",
               "tsConfig": "projects/ionic-logging-service/tsconfig.lib.prod.json"
             },
-            "development": {}
+            "development": {
+              "deleteOutputPath": false
+            }
           }
         },
         "test": {
@@ -64,17 +68,18 @@
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
             "tsConfig": "projects/ionic-logging-viewer/tsconfig.lib.json",
-            "project": "projects/ionic-logging-viewer/ng-package.json"
+            "outputPath": "dist/ionic-logging-viewer"
           },
           "configurations": {
             "production": {
-              "project": "projects/ionic-logging-viewer/ng-package.prod.json",
               "tsConfig": "projects/ionic-logging-viewer/tsconfig.lib.prod.json"
             },
-            "development": {}
+            "development": {
+              "deleteOutputPath": false
+            }
           }
         },
         "test": {

@@ -12,6 +12,9 @@
 	},
 	"license": "MIT",
 	"private": false,
+	"exports": {
+		".": "./src/public_api.ts"
+	},
 	"keywords": [
 		"ionic",
 		"mobile",
